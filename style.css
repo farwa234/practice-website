@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.btn{
+   background-color: #458FF6 !important;
+   color: white !important;
+
+}
+.button{
+    background-color: white !important;
+    color: #458FF6 !important;
+}
+.button:hover{
+    background-color: #458FF6 !important;
+    color: white !important;
+}
+.image{
+    background-image: url(images/Vector\ \(1\).png);
+
+}
+.boxes{
+    background-color:#5A98F2 !important ;
+    color: white;
+}
+.last-footer{
+    background: linear-gradient(#67C3F3,#5A98F2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
